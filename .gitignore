@@ -1,0 +1,28 @@
+# Python and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.env
+.env.*
+!.env.example
+
+# Datasets and experiment outputs
+/dataset/
+/data/raw/
+/data/processed/
+/outputs/
+/runs/
+/wandb/
+/checkpoints/
+
+# Model weights
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+
+# Local editor and OS files
+.DS_Store
+.idea/
+.vscode/
