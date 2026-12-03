@@ -1,6 +1,4 @@
-# AnySyn
-
-Any-to-any multimodal MRI synthesis.
+# AnySyn: Making Unimodal Generators Any-to-Any Multimodal from Partially Observed Modalities
 
 ## Hugging Face
 
