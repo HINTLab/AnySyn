@@ -1,6 +1,7 @@
 # AnySyn: Making Unimodal Generators Any-to-Any Multimodal from Partially Observed Modalities
 
 [![Paper](https://img.shields.io/badge/Paper-arXiv%202612.10851-b31b1b)](https://arxiv.org/abs/2612.10851)
+[![Project Page](https://img.shields.io/badge/Project-Page-2f6fb3)](https://hintlab.github.io/AnySyn/)
 [![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Model-ffb000)](https://huggingface.co/HINTLab/AnySyn)
 [![Code License](https://img.shields.io/badge/Code%20License-Apache%202.0-blue)](LICENSE)
 
