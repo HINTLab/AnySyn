@@ -1,6 +1,22 @@
 # AnySyn: Making Unimodal Generators Any-to-Any Multimodal from Partially Observed Modalities
 
-Guangyuan Li\*, Hongze Song\*, Shengbo Gao, Tianming Du, Shuai Ke, Yifan Li, Wei Zhao, Zhiming Cui, Jiancheng Yang (\* equal contribution)
+[![Paper](https://img.shields.io/badge/Paper-arXiv%202612.10851-b31b1b)](https://arxiv.org/abs/2612.10851)
+[![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Model-ffb000)](https://huggingface.co/HINTLab/AnySyn)
+[![Code License](https://img.shields.io/badge/Code%20License-Apache%202.0-blue)](LICENSE)
+
+Guangyuan Li<sup>1,2\*</sup>, Hongze Song<sup>3\*</sup>, Shengbo Gao<sup>1,2</sup>, Tianming Du<sup>1,2</sup>, Shuai Ke<sup>4</sup>, Yifan Li<sup>5</sup>, Wei Zhao<sup>5</sup>, Zhiming Cui<sup>6</sup>, Jiancheng Yang<sup>1,2†</sup>
+
+<sup>1</sup>ELLIS Institute Finland, <sup>2</sup>Aalto University, <sup>3</sup>Shanghai Jiao Tong University, <sup>4</sup>University of Helsinki, <sup>5</sup>The Second Xiangya Hospital, <sup>6</sup>ShanghaiTech University
+
+<sup>\*</sup>Equal contribution. <sup>†</sup>Corresponding author.
+
+AnySyn learns one joint generative model of all modalities from partially observed data. Given any subset of modalities, including the empty one, it generates the rest.
+
+<p align="center"><img src="assets/teaser.png" width="560" alt="Comparison between AnySyn and existing methods"></p>
+
+*(a) Existing methods need complete samples, and either learn only part of the distribution or train from scratch. (b) AnySyn learns the joint distribution from incomplete samples of several datasets and can use a pretrained backbone. A missing modality is absent from a sample. An unavailable modality is absent from the dataset.*
+
+## Code
 
 AnySyn uses an existing unimodal generator as a shared backbone for all modalities and connects the modality branches with modality attention layers. It trains on complete and partially observed samples. The same model then generates all modalities, or completes the missing ones from any observed subset.
 
@@ -91,6 +107,17 @@ python evaluate.py mcoh --train train.npy --real real.npy --gen generated.npy
 ## Hugging Face
 
 - [Model repository](https://huggingface.co/HINTLab/AnySyn)
+
+## Citation
+
+```bibtex
+@article{li2026anysyn,
+  title   = {AnySyn: Making Unimodal Generators Any-to-Any Multimodal from Partially Observed Modalities},
+  author  = {Li, Guangyuan and Song, Hongze and Gao, Shengbo and Du, Tianming and Ke, Shuai and Li, Yifan and Zhao, Wei and Cui, Zhiming and Yang, Jiancheng},
+  journal = {arXiv preprint arXiv:2612.10851},
+  year    = {2026}
+}
+```
 
 ## License
 
