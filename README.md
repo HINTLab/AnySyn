@@ -5,11 +5,17 @@
 [![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Model-ffb000)](https://huggingface.co/HINTLab/AnySyn)
 [![Code License](https://img.shields.io/badge/Code%20License-Apache%202.0-blue)](LICENSE)
 
-Guangyuan Li<sup>1,2\*</sup>, Hongze Song<sup>3\*</sup>, Shengbo Gao<sup>1,2</sup>, Tianming Du<sup>1,2</sup>, Shuai Ke<sup>4</sup>, Yifan Li<sup>5</sup>, Wei Zhao<sup>5</sup>, Zhiming Cui<sup>6</sup>, Jiancheng Yang<sup>1,2†</sup>
+<p align="center">
+Guangyuan Li<sup>1,2*</sup>, Hongze Song<sup>3*</sup>, Shengbo Gao<sup>1,2</sup>, Tianming Du<sup>1,2</sup>, Shuai Ke<sup>4</sup>, Yifan Li<sup>5</sup>, Wei Zhao<sup>5</sup>, Zhiming Cui<sup>6</sup>, Jiancheng Yang<sup>1,2†</sup>
+</p>
 
+<p align="center">
 <sup>1</sup>ELLIS Institute Finland, <sup>2</sup>Aalto University, <sup>3</sup>Shanghai Jiao Tong University, <sup>4</sup>University of Helsinki, <sup>5</sup>The Second Xiangya Hospital, <sup>6</sup>ShanghaiTech University
+</p>
 
-<sup>\*</sup>Equal contribution. <sup>†</sup>Corresponding author.
+<p align="center">
+<sup>*</sup>Equal contribution. <sup>†</sup>Corresponding author.
+</p>
 
 AnySyn learns one joint generative model of all modalities from partially observed data. Given any subset of modalities, including the empty one, it generates the rest.
 
