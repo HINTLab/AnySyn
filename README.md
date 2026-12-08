@@ -111,9 +111,17 @@ python evaluate.py mcoh --train train.npy --real real.npy --gen generated.npy
 
 `generation` reports FID, precision and recall per modality, `completion` reports SSIM and PSNR of the generated modalities, and `mcoh` reports Matching Coherence. `anysyn/metrics.py` also has the depth, surface normal and digit coherence metrics of the 2D benchmarks.
 
-## Hugging Face
+## Model weights
 
-- [Model repository](https://huggingface.co/HINTLab/AnySyn)
+The weights of the three MRI models are on [Hugging Face](https://huggingface.co/HINTLab/AnySyn), one folder per setting.
+
+| Setting | Modalities | Folder |
+|---|---|---|
+| MR-RATE | T1w, T2w, FLAIR, SWI | `mrrate/` |
+| BraTS | T1w, T1ce, T2w, FLAIR | `brats/` |
+| MR-RATE + BraTS | T1w, T2w, FLAIR, SWI, T1ce | `mrrate_brats/` |
+
+The models use the MAISI-v2 backbone and autoencoder, which are downloaded from the official release (see Setup).
 
 ## Citation
 
