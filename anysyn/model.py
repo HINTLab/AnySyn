@@ -1,6 +1,8 @@
 import copy
+import json
 import math
 from contextlib import contextmanager
+from pathlib import Path
 
 import pytorch_lightning as pl
 import torch
@@ -40,6 +42,20 @@ class AnySyn(pl.LightningModule):
         object.__setattr__(self, "flow", RFlowScheduler(
             num_train_timesteps=1000, use_discrete_timesteps=False, sample_method="uniform",
             use_timestep_transform=backbone == "maisi", scale=1.4))
+
+    @classmethod
+    def from_release(cls, weights, pretrained):
+        """Builds a model from released weights: a folder with config.json and attention.safetensors
+        (the EMA weights of the modality attention layers), plus the backbone weights in pretrained."""
+        from safetensors.torch import load_file
+
+        weights = Path(weights)
+        cfg = json.loads((weights / "config.json").read_text())
+        model = cls(cfg["backbone"], cfg["labels"], pretrained)
+        state = load_file(str(weights / "attention.safetensors"))
+        model.net.attention.load_state_dict(state)
+        model.ema.load_state_dict(state)
+        return model
 
     @property
     def trained(self):

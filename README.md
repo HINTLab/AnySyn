@@ -121,7 +121,13 @@ The weights of the three MRI models are on [Hugging Face](https://huggingface.co
 | BraTS | T1w, T1ce, T2w, FLAIR | `brats/` |
 | MR-RATE + BraTS | T1w, T2w, FLAIR, SWI, T1ce | `mrrate_brats/` |
 
-The models use the MAISI-v2 backbone and autoencoder, which are downloaded from the official release (see Setup).
+The models use the MAISI-v2 backbone and autoencoder, which are downloaded from the official release (see Setup). Each folder holds the EMA weights of the modality attention layers (`attention.safetensors`) and the modalities with their class labels (`config.json`). To sample with them, pass the folder and the MAISI-v2 weights to `sample.py`.
+
+```bash
+huggingface-cli download HINTLab/AnySyn --local-dir AnySyn_weights
+python sample.py --weights AnySyn_weights/mrrate --pretrained diff_unet_3d_rflow-mr-brain_v0.pt \
+    --data data/test --observed 0 0 0 0 --out generated.npy
+```
 
 ## Citation
 
